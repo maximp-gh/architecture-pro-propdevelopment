@@ -1,0 +1,20 @@
+# Не должен работать в audit-zone
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-privileged
+  namespace: audit-zone
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    securityContext:
+      privileged: true  # because of this
+      runAsNonRoot: true
+      #readOnlyRootFilesystem: true
+      #allowPrivilegeEscalation: false
+      seccompProfile:
+        type: RuntimeDefault   # или Localhost
+      capabilities:
+        drop:
+        - ALL

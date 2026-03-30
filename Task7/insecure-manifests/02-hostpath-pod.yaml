@@ -1,0 +1,28 @@
+# test-hostpath-violation.yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-hostpath
+  namespace: audit-zone
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+    securityContext:
+      runAsNonRoot: true
+      #readOnlyRootFilesystem: true
+      allowPrivilegeEscalation: false
+      seccompProfile:
+        type: RuntimeDefault   # или Localhost
+      capabilities:
+        drop:
+        - ALL
+    volumeMounts:
+      - name: host-filesystem
+        mountPath: /host
+        readOnly: false
+  volumes:
+  - name: host-filesystem
+    hostPath:
+      path: /
+      type: Directory
