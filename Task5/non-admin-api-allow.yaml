@@ -1,0 +1,27 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: non-admin-api-allow
+spec:
+  podSelector:
+#    matchLabels:
+#      role: admin-back-end-api
+    matchExpressions:
+      - key: role
+        operator: In
+        values:
+          - admin-back-end-api
+          - admin-front-end
+  policyTypes:
+  - Ingress
+  - Egress
+  ingress:
+  - from:
+      - podSelector:
+          matchLabels:
+            role: admin-front-end
+  egress:
+  - to:
+      - podSelector:
+          matchLabels:
+            role: admin-front-end

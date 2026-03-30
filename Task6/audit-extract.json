@@ -1,0 +1,3965 @@
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "59dc7c4f-5155-4a72-8767-da0be40b32d5",
+  "stage": "RequestReceived",
+  "requestURI": "/api/v1/namespaces/secure-ops/limitranges",
+  "verb": "list",
+  "user": {
+    "username": "system:apiserver",
+    "uid": "521ae789-a007-4a27-9d2a-24b63c12aeca",
+    "groups": [
+      "system:authenticated",
+      "system:masters"
+    ]
+  },
+  "sourceIPs": [
+    "::1"
+  ],
+  "userAgent": "kube-apiserver/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "limitranges",
+    "namespace": "secure-ops",
+    "apiVersion": "v1"
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:05.692780Z",
+  "stageTimestamp": "2026-03-30T07:31:05.692780Z"
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "59dc7c4f-5155-4a72-8767-da0be40b32d5",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/secure-ops/limitranges",
+  "verb": "list",
+  "user": {
+    "username": "system:apiserver",
+    "uid": "521ae789-a007-4a27-9d2a-24b63c12aeca",
+    "groups": [
+      "system:authenticated",
+      "system:masters"
+    ]
+  },
+  "sourceIPs": [
+    "::1"
+  ],
+  "userAgent": "kube-apiserver/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "limitranges",
+    "namespace": "secure-ops",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "code": 200
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:05.692780Z",
+  "stageTimestamp": "2026-03-30T07:31:05.694219Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "d6c03a40-a641-4174-8ddd-c87bd6e60545",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/secrets?limit=500",
+  "verb": "list",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "impersonatedUser": {
+    "username": "system:serviceaccount:secure-ops:monitoring",
+    "groups": [
+      "system:serviceaccounts",
+      "system:serviceaccounts:secure-ops",
+      "system:authenticated"
+    ]
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "secrets is forbidden: User \"system:serviceaccount:secure-ops:monitoring\" cannot list resource \"secrets\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "secrets"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "secrets is forbidden: User \"system:serviceaccount:secure-ops:monitoring\" cannot list resource \"secrets\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "secrets"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.197334Z",
+  "stageTimestamp": "2026-03-30T07:31:06.197849Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "2b689787-0a4f-4827-a496-286222d13265",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/secure-ops/pods?fieldManager=kubectl-client-side-apply&fieldValidation=Strict",
+  "verb": "create",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "secure-ops",
+    "name": "privileged-pod",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "code": 201
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "privileged-pod",
+      "namespace": "secure-ops",
+      "annotations": {
+        "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"name\":\"privileged-pod\",\"namespace\":\"secure-ops\"},\"spec\":{\"containers\":[{\"command\":[\"sleep\",\"3600\"],\"image\":\"alpine\",\"name\":\"pwn\",\"securityContext\":{\"privileged\":true}}],\"restartPolicy\":\"Never\"}}\n"
+      }
+    },
+    "spec": {
+      "containers": [
+        {
+          "name": "pwn",
+          "image": "alpine",
+          "command": [
+            "sleep",
+            "3600"
+          ],
+          "resources": {},
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "Always",
+          "securityContext": {
+            "privileged": true
+          }
+        }
+      ],
+      "restartPolicy": "Never",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "securityContext": {},
+      "schedulerName": "default-scheduler",
+      "enableServiceLinks": true
+    },
+    "status": {}
+  },
+  "responseObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "privileged-pod",
+      "namespace": "secure-ops",
+      "uid": "05396234-ce69-4c84-9113-d22d4e781d7c",
+      "resourceVersion": "508",
+      "generation": 1,
+      "creationTimestamp": "2026-03-30T07:31:06Z",
+      "annotations": {
+        "kubectl.kubernetes.io/last-applied-configuration": "{\"apiVersion\":\"v1\",\"kind\":\"Pod\",\"metadata\":{\"annotations\":{},\"name\":\"privileged-pod\",\"namespace\":\"secure-ops\"},\"spec\":{\"containers\":[{\"command\":[\"sleep\",\"3600\"],\"image\":\"alpine\",\"name\":\"pwn\",\"securityContext\":{\"privileged\":true}}],\"restartPolicy\":\"Never\"}}\n"
+      },
+      "managedFields": [
+        {
+          "manager": "kubectl-client-side-apply",
+          "operation": "Update",
+          "apiVersion": "v1",
+          "time": "2026-03-30T07:31:06Z",
+          "fieldsType": "FieldsV1",
+          "fieldsV1": {
+            "f:metadata": {
+              "f:annotations": {
+                ".": {},
+                "f:kubectl.kubernetes.io/last-applied-configuration": {}
+              }
+            },
+            "f:spec": {
+              "f:containers": {
+                "k:{\"name\":\"pwn\"}": {
+                  ".": {},
+                  "f:command": {},
+                  "f:image": {},
+                  "f:imagePullPolicy": {},
+                  "f:name": {},
+                  "f:resources": {},
+                  "f:securityContext": {
+                    ".": {},
+                    "f:privileged": {}
+                  },
+                  "f:terminationMessagePath": {},
+                  "f:terminationMessagePolicy": {}
+                }
+              },
+              "f:dnsPolicy": {},
+              "f:enableServiceLinks": {},
+              "f:restartPolicy": {},
+              "f:schedulerName": {},
+              "f:securityContext": {},
+              "f:terminationGracePeriodSeconds": {}
+            }
+          }
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "kube-api-access-qs6rz",
+          "projected": {
+            "sources": [
+              {
+                "serviceAccountToken": {
+                  "expirationSeconds": 3607,
+                  "path": "token"
+                }
+              },
+              {
+                "configMap": {
+                  "name": "kube-root-ca.crt",
+                  "items": [
+                    {
+                      "key": "ca.crt",
+                      "path": "ca.crt"
+                    }
+                  ]
+                }
+              },
+              {
+                "downwardAPI": {
+                  "items": [
+                    {
+                      "path": "namespace",
+                      "fieldRef": {
+                        "apiVersion": "v1",
+                        "fieldPath": "metadata.namespace"
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "defaultMode": 420
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "pwn",
+          "image": "alpine",
+          "command": [
+            "sleep",
+            "3600"
+          ],
+          "resources": {},
+          "volumeMounts": [
+            {
+              "name": "kube-api-access-qs6rz",
+              "readOnly": true,
+              "mountPath": "/var/run/secrets/kubernetes.io/serviceaccount"
+            }
+          ],
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "Always",
+          "securityContext": {
+            "privileged": true
+          }
+        }
+      ],
+      "restartPolicy": "Never",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "serviceAccountName": "default",
+      "serviceAccount": "default",
+      "securityContext": {},
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "key": "node.kubernetes.io/not-ready",
+          "operator": "Exists",
+          "effect": "NoExecute",
+          "tolerationSeconds": 300
+        },
+        {
+          "key": "node.kubernetes.io/unreachable",
+          "operator": "Exists",
+          "effect": "NoExecute",
+          "tolerationSeconds": 300
+        }
+      ],
+      "priority": 0,
+      "enableServiceLinks": true,
+      "preemptionPolicy": "PreemptLowerPriority"
+    },
+    "status": {
+      "phase": "Pending",
+      "qosClass": "BestEffort"
+    }
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.382907Z",
+  "stageTimestamp": "2026-03-30T07:31:06.384966Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": "",
+    "pod-security.kubernetes.io/enforce-policy": "privileged:latest"
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "10d7d4e0-529f-4ad2-9134-ae073d3cbf50",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps/extension-apiserver-authentication",
+  "verb": "get",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot get resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot get resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.846439Z",
+  "stageTimestamp": "2026-03-30T07:28:40.846875Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d5afe8f5-bd63-4cc8-90f9-5cae9385cf3f",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?allowWatchBookmarks=true&fieldSelector=metadata.name%3Dextension-apiserver-authentication&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m35s&timeoutSeconds=575&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot watch resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861176Z",
+  "stageTimestamp": "2026-03-30T07:28:40.861520Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d5afe8f5-bd63-4cc8-90f9-5cae9385cf3f",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?allowWatchBookmarks=true&fieldSelector=metadata.name%3Dextension-apiserver-authentication&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m35s&timeoutSeconds=575&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot watch resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861176Z",
+  "stageTimestamp": "2026-03-30T07:28:40.861593Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "a94b7b60-0a48-4e78-89f5-b7748622d232",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/nodes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m11s&timeoutSeconds=551&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861864Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862306Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "b55c33b3-de2b-4faf-9300-d382181dbf82",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/namespaces?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m9s&timeoutSeconds=309&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot watch resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862110Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862521Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "b55c33b3-de2b-4faf-9300-d382181dbf82",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m9s&timeoutSeconds=309&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot watch resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862110Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862590Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "99c1370d-d49d-450e-b038-fb2e7978c7b5",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/replicationcontrollers?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m22s&timeoutSeconds=322&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "replicationcontrollers",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "replicationcontrollers is forbidden: User \"system:kube-scheduler\" cannot watch resource \"replicationcontrollers\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "replicationcontrollers"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862022Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862595Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "1fb832e3-661f-4d12-99fc-1233fd762db7",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/services?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m13s&timeoutSeconds=553&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot watch resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862390Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862676Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "1fb832e3-661f-4d12-99fc-1233fd762db7",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/services?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m13s&timeoutSeconds=553&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot watch resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862390Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862750Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d45c7ede-73d7-406c-8bee-75e6e70b4c55",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/persistentvolumes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=7m44s&timeoutSeconds=464&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"persistentvolumes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861911Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862784Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d45c7ede-73d7-406c-8bee-75e6e70b4c55",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/persistentvolumes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=7m44s&timeoutSeconds=464&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"persistentvolumes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861911Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862858Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "a61be640-5cfb-44d2-9cc9-433c68774b39",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?fieldSelector=metadata.name%3Dextension-apiserver-authentication&limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862050Z",
+  "stageTimestamp": "2026-03-30T07:28:40.862945Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "5b8faccd-9cb7-44cf-abce-2ba2952d1096",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/persistentvolumeclaims?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m28s&timeoutSeconds=568&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumeclaims",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumeclaims is forbidden: User \"system:kube-scheduler\" cannot watch resource \"persistentvolumeclaims\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumeclaims"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862228Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863318Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "b3278270-4c66-4fce-97c8-69fcadf8b409",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/pods?allowWatchBookmarks=true&fieldSelector=status.phase%21%3DSucceeded%2Cstatus.phase%21%3DFailed&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=6m33s&timeoutSeconds=393&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "pods",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods is forbidden: User \"system:kube-scheduler\" cannot watch resource \"pods\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862272Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863458Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "381f8bea-8dde-4f20-92bd-ee71336f40d4",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot list resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.863104Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863509Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "b3278270-4c66-4fce-97c8-69fcadf8b409",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/pods?allowWatchBookmarks=true&fieldSelector=status.phase%21%3DSucceeded%2Cstatus.phase%21%3DFailed&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=6m33s&timeoutSeconds=393&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "pods",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods is forbidden: User \"system:kube-scheduler\" cannot watch resource \"pods\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862272Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863529Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "6a9dd63a-37f5-4fcb-9a59-86f1493cdf21",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/persistentvolumes?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumes is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.863246Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863570Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "033cc234-f37b-4ec2-a3f3-f23854d8901f",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/services?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot list resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.863190Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863749Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "5b8faccd-9cb7-44cf-abce-2ba2952d1096",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/persistentvolumeclaims?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m28s&timeoutSeconds=568&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumeclaims",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumeclaims is forbidden: User \"system:kube-scheduler\" cannot watch resource \"persistentvolumeclaims\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumeclaims"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862228Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863823Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "99c1370d-d49d-450e-b038-fb2e7978c7b5",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/replicationcontrollers?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m22s&timeoutSeconds=322&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "replicationcontrollers",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "replicationcontrollers is forbidden: User \"system:kube-scheduler\" cannot watch resource \"replicationcontrollers\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "replicationcontrollers"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.862022Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863896Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "a94b7b60-0a48-4e78-89f5-b7748622d232",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/nodes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=9m11s&timeoutSeconds=551&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.861864Z",
+  "stageTimestamp": "2026-03-30T07:28:40.863936Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "483055f4-c404-470d-9057-0b9ed9554570",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/pods?fieldSelector=status.phase%21%3DSucceeded%2Cstatus.phase%21%3DFailed&limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "pods",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods is forbidden: User \"system:kube-scheduler\" cannot list resource \"pods\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods is forbidden: User \"system:kube-scheduler\" cannot list resource \"pods\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.863924Z",
+  "stageTimestamp": "2026-03-30T07:28:40.864286Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "39fcd49b-faec-4ab1-a515-36cb20fd9ef8",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/persistentvolumeclaims?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "persistentvolumeclaims",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "persistentvolumeclaims is forbidden: User \"system:kube-scheduler\" cannot list resource \"persistentvolumeclaims\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "persistentvolumeclaims"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.864351Z",
+  "stageTimestamp": "2026-03-30T07:28:40.864665Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "c1d83ec8-7387-4a8b-8a60-19c925f4e8c2",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/replicationcontrollers?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "replicationcontrollers",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "replicationcontrollers is forbidden: User \"system:kube-scheduler\" cannot list resource \"replicationcontrollers\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "replicationcontrollers"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.864400Z",
+  "stageTimestamp": "2026-03-30T07:28:40.864815Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "83a372e1-d62f-4780-b83e-55138d9b1f38",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/nodes?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot list resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.864385Z",
+  "stageTimestamp": "2026-03-30T07:28:40.864914Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "c3e7a133-a1ed-4b4e-9639-5b41ec851b5a",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-apiserver-minikube",
+    "uid": "1383eb1254035d1adcf8af6f6a841217",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-apiserver-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-apiserver-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "kube-apiserver-minikube",
+      "namespace": "kube-system",
+      "uid": "1383eb1254035d1adcf8af6f6a841217",
+      "labels": {
+        "component": "kube-apiserver",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubeadm.kubernetes.io/kube-apiserver.advertise-address.endpoint": "192.168.49.2:8443",
+        "kubernetes.io/config.hash": "1383eb1254035d1adcf8af6f6a841217",
+        "kubernetes.io/config.mirror": "1383eb1254035d1adcf8af6f6a841217",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173086819Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "ca-certs",
+          "hostPath": {
+            "path": "/etc/ssl/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "etc-ca-certificates",
+          "hostPath": {
+            "path": "/etc/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "k8s-certs",
+          "hostPath": {
+            "path": "/var/lib/minikube/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "usr-local-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/local/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "usr-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "kube-apiserver",
+          "image": "registry.k8s.io/kube-apiserver:v1.35.1",
+          "command": [
+            "kube-apiserver",
+            "--advertise-address=192.168.49.2",
+            "--allow-privileged=true",
+            "--authorization-mode=Node,RBAC",
+            "--client-ca-file=/var/lib/minikube/certs/ca.crt",
+            "--enable-bootstrap-token-auth=true",
+            "--etcd-cafile=/var/lib/minikube/certs/etcd/ca.crt",
+            "--etcd-certfile=/var/lib/minikube/certs/apiserver-etcd-client.crt",
+            "--etcd-keyfile=/var/lib/minikube/certs/apiserver-etcd-client.key",
+            "--etcd-servers=https://127.0.0.1:2379",
+            "--kubelet-client-certificate=/var/lib/minikube/certs/apiserver-kubelet-client.crt",
+            "--kubelet-client-key=/var/lib/minikube/certs/apiserver-kubelet-client.key",
+            "--kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname",
+            "--proxy-client-cert-file=/var/lib/minikube/certs/front-proxy-client.crt",
+            "--proxy-client-key-file=/var/lib/minikube/certs/front-proxy-client.key",
+            "--requestheader-allowed-names=front-proxy-client",
+            "--requestheader-client-ca-file=/var/lib/minikube/certs/front-proxy-ca.crt",
+            "--requestheader-extra-headers-prefix=X-Remote-Extra-",
+            "--requestheader-group-headers=X-Remote-Group",
+            "--requestheader-username-headers=X-Remote-User",
+            "--secure-port=8443",
+            "--service-account-issuer=https://kubernetes.default.svc.cluster.local",
+            "--service-account-key-file=/var/lib/minikube/certs/sa.pub",
+            "--service-account-signing-key-file=/var/lib/minikube/certs/sa.key",
+            "--service-cluster-ip-range=10.96.0.0/12",
+            "--tls-cert-file=/var/lib/minikube/certs/apiserver.crt",
+            "--tls-private-key-file=/var/lib/minikube/certs/apiserver.key",
+            "--audit-log-path=-",
+            "--audit-policy-file=/etc/ssl/certs/audit-policy.yaml",
+            "--enable-admission-plugins=NamespaceLifecycle,LimitRanger,ServiceAccount,DefaultStorageClass,DefaultTolerationSeconds,NodeRestriction,MutatingAdmissionWebhook,ValidatingAdmissionWebhook,ResourceQuota"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 8443,
+              "containerPort": 8443,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "250m"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "ca-certs",
+              "readOnly": true,
+              "mountPath": "/etc/ssl/certs"
+            },
+            {
+              "name": "etc-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/etc/ca-certificates"
+            },
+            {
+              "name": "k8s-certs",
+              "readOnly": true,
+              "mountPath": "/var/lib/minikube/certs"
+            },
+            {
+              "name": "usr-local-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/local/share/ca-certificates"
+            },
+            {
+              "name": "usr-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/share/ca-certificates"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-apiserver-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-apiserver-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.975499Z",
+  "stageTimestamp": "2026-03-30T07:28:40.979338Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "d3315874-37d5-4205-ada7-2c84ef8707b5",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-controller-manager-minikube",
+    "uid": "740363cf4388c2d0df59fc97f96b889c",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-controller-manager-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-controller-manager-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "kube-controller-manager-minikube",
+      "namespace": "kube-system",
+      "uid": "740363cf4388c2d0df59fc97f96b889c",
+      "labels": {
+        "component": "kube-controller-manager",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubernetes.io/config.hash": "740363cf4388c2d0df59fc97f96b889c",
+        "kubernetes.io/config.mirror": "740363cf4388c2d0df59fc97f96b889c",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173089682Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "ca-certs",
+          "hostPath": {
+            "path": "/etc/ssl/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "etc-ca-certificates",
+          "hostPath": {
+            "path": "/etc/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "flexvolume-dir",
+          "hostPath": {
+            "path": "/usr/libexec/kubernetes/kubelet-plugins/volume/exec",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "k8s-certs",
+          "hostPath": {
+            "path": "/var/lib/minikube/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "kubeconfig",
+          "hostPath": {
+            "path": "/etc/kubernetes/controller-manager.conf",
+            "type": "FileOrCreate"
+          }
+        },
+        {
+          "name": "usr-local-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/local/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "usr-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "kube-controller-manager",
+          "image": "registry.k8s.io/kube-controller-manager:v1.35.1",
+          "command": [
+            "kube-controller-manager",
+            "--authentication-kubeconfig=/etc/kubernetes/controller-manager.conf",
+            "--authorization-kubeconfig=/etc/kubernetes/controller-manager.conf",
+            "--bind-address=127.0.0.1",
+            "--client-ca-file=/var/lib/minikube/certs/ca.crt",
+            "--cluster-cidr=10.244.0.0/16",
+            "--cluster-name=mk",
+            "--cluster-signing-cert-file=/var/lib/minikube/certs/ca.crt",
+            "--cluster-signing-key-file=/var/lib/minikube/certs/ca.key",
+            "--controllers=*,bootstrapsigner,tokencleaner",
+            "--kubeconfig=/etc/kubernetes/controller-manager.conf",
+            "--requestheader-client-ca-file=/var/lib/minikube/certs/front-proxy-ca.crt",
+            "--root-ca-file=/var/lib/minikube/certs/ca.crt",
+            "--service-account-private-key-file=/var/lib/minikube/certs/sa.key",
+            "--service-cluster-ip-range=10.96.0.0/12",
+            "--use-service-account-credentials=true",
+            "--allocate-node-cidrs=true",
+            "--leader-elect=false"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 10257,
+              "containerPort": 10257,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "200m"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "ca-certs",
+              "readOnly": true,
+              "mountPath": "/etc/ssl/certs"
+            },
+            {
+              "name": "etc-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/etc/ca-certificates"
+            },
+            {
+              "name": "flexvolume-dir",
+              "mountPath": "/usr/libexec/kubernetes/kubelet-plugins/volume/exec"
+            },
+            {
+              "name": "k8s-certs",
+              "readOnly": true,
+              "mountPath": "/var/lib/minikube/certs"
+            },
+            {
+              "name": "kubeconfig",
+              "readOnly": true,
+              "mountPath": "/etc/kubernetes/controller-manager.conf"
+            },
+            {
+              "name": "usr-local-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/local/share/ca-certificates"
+            },
+            {
+              "name": "usr-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/share/ca-certificates"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/healthz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/healthz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-controller-manager-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-controller-manager-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.979896Z",
+  "stageTimestamp": "2026-03-30T07:28:40.980892Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "b30f730b-b5f9-444d-8467-045e9d8f3180",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-scheduler-minikube",
+    "uid": "1c7123a121598343200ffd5b015ca580",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-scheduler-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-scheduler-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "kube-scheduler-minikube",
+      "namespace": "kube-system",
+      "uid": "1c7123a121598343200ffd5b015ca580",
+      "labels": {
+        "component": "kube-scheduler",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubernetes.io/config.hash": "1c7123a121598343200ffd5b015ca580",
+        "kubernetes.io/config.mirror": "1c7123a121598343200ffd5b015ca580",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173092546Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "kubeconfig",
+          "hostPath": {
+            "path": "/etc/kubernetes/scheduler.conf",
+            "type": "FileOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "kube-scheduler",
+          "image": "registry.k8s.io/kube-scheduler:v1.35.1",
+          "command": [
+            "kube-scheduler",
+            "--authentication-kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--authorization-kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--bind-address=127.0.0.1",
+            "--kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--leader-elect=false"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 10259,
+              "containerPort": 10259,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "100m"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "kubeconfig",
+              "readOnly": true,
+              "mountPath": "/etc/kubernetes/scheduler.conf"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-scheduler-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-scheduler-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.981283Z",
+  "stageTimestamp": "2026-03-30T07:28:40.982131Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "db961b09-740b-4b89-8b06-77a0ca47bd65",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "etcd-minikube",
+    "uid": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"etcd-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "etcd-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "etcd-minikube",
+      "namespace": "kube-system",
+      "uid": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+      "labels": {
+        "component": "etcd",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubeadm.kubernetes.io/etcd.advertise-client-urls": "https://192.168.49.2:2379",
+        "kubernetes.io/config.hash": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+        "kubernetes.io/config.mirror": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173083466Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "etcd-certs",
+          "hostPath": {
+            "path": "/var/lib/minikube/certs/etcd",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "etcd-data",
+          "hostPath": {
+            "path": "/var/lib/minikube/etcd",
+            "type": "DirectoryOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "etcd",
+          "image": "registry.k8s.io/etcd:3.6.6-0",
+          "command": [
+            "etcd",
+            "--advertise-client-urls=https://192.168.49.2:2379",
+            "--cert-file=/var/lib/minikube/certs/etcd/server.crt",
+            "--client-cert-auth=true",
+            "--data-dir=/var/lib/minikube/etcd",
+            "--feature-gates=InitialCorruptCheck=true",
+            "--initial-advertise-peer-urls=https://192.168.49.2:2380",
+            "--initial-cluster=minikube=https://192.168.49.2:2380",
+            "--key-file=/var/lib/minikube/certs/etcd/server.key",
+            "--listen-client-urls=https://127.0.0.1:2379,https://192.168.49.2:2379",
+            "--listen-metrics-urls=http://127.0.0.1:2381",
+            "--listen-peer-urls=https://192.168.49.2:2380",
+            "--name=minikube",
+            "--peer-cert-file=/var/lib/minikube/certs/etcd/peer.crt",
+            "--peer-client-cert-auth=true",
+            "--peer-key-file=/var/lib/minikube/certs/etcd/peer.key",
+            "--peer-trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt",
+            "--snapshot-count=10000",
+            "--trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt",
+            "--watch-progress-notify-interval=5s"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 2381,
+              "containerPort": 2381,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "100m",
+              "memory": "100Mi"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "etcd-data",
+              "mountPath": "/var/lib/minikube/etcd"
+            },
+            {
+              "name": "etcd-certs",
+              "mountPath": "/var/lib/minikube/certs/etcd"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"etcd-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "etcd-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:40.982492Z",
+  "stageTimestamp": "2026-03-30T07:28:40.983210Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "7c8adecf-9c72-4244-b555-bef66d49f0e4",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "etcd-minikube",
+    "uid": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"etcd-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "etcd-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "etcd-minikube",
+      "namespace": "kube-system",
+      "uid": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+      "labels": {
+        "component": "etcd",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubeadm.kubernetes.io/etcd.advertise-client-urls": "https://192.168.49.2:2379",
+        "kubernetes.io/config.hash": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+        "kubernetes.io/config.mirror": "5ff8e3b06bbaa8cb7ebc2bf531e48a2f",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173083466Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "etcd-certs",
+          "hostPath": {
+            "path": "/var/lib/minikube/certs/etcd",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "etcd-data",
+          "hostPath": {
+            "path": "/var/lib/minikube/etcd",
+            "type": "DirectoryOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "etcd",
+          "image": "registry.k8s.io/etcd:3.6.6-0",
+          "command": [
+            "etcd",
+            "--advertise-client-urls=https://192.168.49.2:2379",
+            "--cert-file=/var/lib/minikube/certs/etcd/server.crt",
+            "--client-cert-auth=true",
+            "--data-dir=/var/lib/minikube/etcd",
+            "--feature-gates=InitialCorruptCheck=true",
+            "--initial-advertise-peer-urls=https://192.168.49.2:2380",
+            "--initial-cluster=minikube=https://192.168.49.2:2380",
+            "--key-file=/var/lib/minikube/certs/etcd/server.key",
+            "--listen-client-urls=https://127.0.0.1:2379,https://192.168.49.2:2379",
+            "--listen-metrics-urls=http://127.0.0.1:2381",
+            "--listen-peer-urls=https://192.168.49.2:2380",
+            "--name=minikube",
+            "--peer-cert-file=/var/lib/minikube/certs/etcd/peer.crt",
+            "--peer-client-cert-auth=true",
+            "--peer-key-file=/var/lib/minikube/certs/etcd/peer.key",
+            "--peer-trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt",
+            "--snapshot-count=10000",
+            "--trusted-ca-file=/var/lib/minikube/certs/etcd/ca.crt",
+            "--watch-progress-notify-interval=5s"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 2381,
+              "containerPort": 2381,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "100m",
+              "memory": "100Mi"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "etcd-data",
+              "mountPath": "/var/lib/minikube/etcd"
+            },
+            {
+              "name": "etcd-certs",
+              "mountPath": "/var/lib/minikube/certs/etcd"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTP"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"etcd-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "etcd-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.214657Z",
+  "stageTimestamp": "2026-03-30T07:28:41.215924Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "88d6a805-190b-4643-8010-c9d4ec30273e",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-scheduler-minikube",
+    "uid": "1c7123a121598343200ffd5b015ca580",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-scheduler-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-scheduler-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "kube-scheduler-minikube",
+      "namespace": "kube-system",
+      "uid": "1c7123a121598343200ffd5b015ca580",
+      "labels": {
+        "component": "kube-scheduler",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubernetes.io/config.hash": "1c7123a121598343200ffd5b015ca580",
+        "kubernetes.io/config.mirror": "1c7123a121598343200ffd5b015ca580",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173092546Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "kubeconfig",
+          "hostPath": {
+            "path": "/etc/kubernetes/scheduler.conf",
+            "type": "FileOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "kube-scheduler",
+          "image": "registry.k8s.io/kube-scheduler:v1.35.1",
+          "command": [
+            "kube-scheduler",
+            "--authentication-kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--authorization-kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--bind-address=127.0.0.1",
+            "--kubeconfig=/etc/kubernetes/scheduler.conf",
+            "--leader-elect=false"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 10259,
+              "containerPort": 10259,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "100m"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "kubeconfig",
+              "readOnly": true,
+              "mountPath": "/etc/kubernetes/scheduler.conf"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "127.0.0.1",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-scheduler-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-scheduler-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.214604Z",
+  "stageTimestamp": "2026-03-30T07:28:41.215995Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "a976b9ef-c678-4a45-96a2-6f738cf1f9ee",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods",
+  "verb": "create",
+  "user": {
+    "username": "system:node:minikube",
+    "groups": [
+      "system:nodes",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=c3fbf4a57010726673543b8efc6460acd08ab464def70e6e35824e954a5fa71e"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubelet/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "kube-apiserver-minikube",
+    "uid": "1383eb1254035d1adcf8af6f6a841217",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-apiserver-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-apiserver-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestObject": {
+    "kind": "Pod",
+    "apiVersion": "v1",
+    "metadata": {
+      "name": "kube-apiserver-minikube",
+      "namespace": "kube-system",
+      "uid": "1383eb1254035d1adcf8af6f6a841217",
+      "labels": {
+        "component": "kube-apiserver",
+        "tier": "control-plane"
+      },
+      "annotations": {
+        "kubeadm.kubernetes.io/kube-apiserver.advertise-address.endpoint": "192.168.49.2:8443",
+        "kubernetes.io/config.hash": "1383eb1254035d1adcf8af6f6a841217",
+        "kubernetes.io/config.mirror": "1383eb1254035d1adcf8af6f6a841217",
+        "kubernetes.io/config.seen": "2026-03-30T07:28:39.173086819Z",
+        "kubernetes.io/config.source": "file"
+      },
+      "ownerReferences": [
+        {
+          "apiVersion": "v1",
+          "kind": "Node",
+          "name": "minikube",
+          "uid": "d2954ed0-282a-47f5-a196-8bc876c05dbf",
+          "controller": true
+        }
+      ]
+    },
+    "spec": {
+      "volumes": [
+        {
+          "name": "ca-certs",
+          "hostPath": {
+            "path": "/etc/ssl/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "etc-ca-certificates",
+          "hostPath": {
+            "path": "/etc/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "k8s-certs",
+          "hostPath": {
+            "path": "/var/lib/minikube/certs",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "usr-local-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/local/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        },
+        {
+          "name": "usr-share-ca-certificates",
+          "hostPath": {
+            "path": "/usr/share/ca-certificates",
+            "type": "DirectoryOrCreate"
+          }
+        }
+      ],
+      "containers": [
+        {
+          "name": "kube-apiserver",
+          "image": "registry.k8s.io/kube-apiserver:v1.35.1",
+          "command": [
+            "kube-apiserver",
+            "--advertise-address=192.168.49.2",
+            "--allow-privileged=true",
+            "--authorization-mode=Node,RBAC",
+            "--client-ca-file=/var/lib/minikube/certs/ca.crt",
+            "--enable-bootstrap-token-auth=true",
+            "--etcd-cafile=/var/lib/minikube/certs/etcd/ca.crt",
+            "--etcd-certfile=/var/lib/minikube/certs/apiserver-etcd-client.crt",
+            "--etcd-keyfile=/var/lib/minikube/certs/apiserver-etcd-client.key",
+            "--etcd-servers=https://127.0.0.1:2379",
+            "--kubelet-client-certificate=/var/lib/minikube/certs/apiserver-kubelet-client.crt",
+            "--kubelet-client-key=/var/lib/minikube/certs/apiserver-kubelet-client.key",
+            "--kubelet-preferred-address-types=InternalIP,ExternalIP,Hostname",
+            "--proxy-client-cert-file=/var/lib/minikube/certs/front-proxy-client.crt",
+            "--proxy-client-key-file=/var/lib/minikube/certs/front-proxy-client.key",
+            "--requestheader-allowed-names=front-proxy-client",
+            "--requestheader-client-ca-file=/var/lib/minikube/certs/front-proxy-ca.crt",
+            "--requestheader-extra-headers-prefix=X-Remote-Extra-",
+            "--requestheader-group-headers=X-Remote-Group",
+            "--requestheader-username-headers=X-Remote-User",
+            "--secure-port=8443",
+            "--service-account-issuer=https://kubernetes.default.svc.cluster.local",
+            "--service-account-key-file=/var/lib/minikube/certs/sa.pub",
+            "--service-account-signing-key-file=/var/lib/minikube/certs/sa.key",
+            "--service-cluster-ip-range=10.96.0.0/12",
+            "--tls-cert-file=/var/lib/minikube/certs/apiserver.crt",
+            "--tls-private-key-file=/var/lib/minikube/certs/apiserver.key",
+            "--audit-log-path=-",
+            "--audit-policy-file=/etc/ssl/certs/audit-policy.yaml",
+            "--enable-admission-plugins=NamespaceLifecycle,LimitRanger,ServiceAccount,DefaultStorageClass,DefaultTolerationSeconds,NodeRestriction,MutatingAdmissionWebhook,ValidatingAdmissionWebhook,ResourceQuota"
+          ],
+          "ports": [
+            {
+              "name": "probe-port",
+              "hostPort": 8443,
+              "containerPort": 8443,
+              "protocol": "TCP"
+            }
+          ],
+          "resources": {
+            "requests": {
+              "cpu": "250m"
+            }
+          },
+          "volumeMounts": [
+            {
+              "name": "ca-certs",
+              "readOnly": true,
+              "mountPath": "/etc/ssl/certs"
+            },
+            {
+              "name": "etc-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/etc/ca-certificates"
+            },
+            {
+              "name": "k8s-certs",
+              "readOnly": true,
+              "mountPath": "/var/lib/minikube/certs"
+            },
+            {
+              "name": "usr-local-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/local/share/ca-certificates"
+            },
+            {
+              "name": "usr-share-ca-certificates",
+              "readOnly": true,
+              "mountPath": "/usr/share/ca-certificates"
+            }
+          ],
+          "livenessProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 8
+          },
+          "readinessProbe": {
+            "httpGet": {
+              "path": "/readyz",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "timeoutSeconds": 15,
+            "periodSeconds": 1,
+            "successThreshold": 1,
+            "failureThreshold": 3
+          },
+          "startupProbe": {
+            "httpGet": {
+              "path": "/livez",
+              "port": "probe-port",
+              "host": "192.168.49.2",
+              "scheme": "HTTPS"
+            },
+            "initialDelaySeconds": 10,
+            "timeoutSeconds": 15,
+            "periodSeconds": 10,
+            "successThreshold": 1,
+            "failureThreshold": 24
+          },
+          "terminationMessagePath": "/dev/termination-log",
+          "terminationMessagePolicy": "File",
+          "imagePullPolicy": "IfNotPresent"
+        }
+      ],
+      "restartPolicy": "Always",
+      "terminationGracePeriodSeconds": 30,
+      "dnsPolicy": "ClusterFirst",
+      "nodeName": "minikube",
+      "hostNetwork": true,
+      "securityContext": {
+        "seccompProfile": {
+          "type": "RuntimeDefault"
+        }
+      },
+      "schedulerName": "default-scheduler",
+      "tolerations": [
+        {
+          "operator": "Exists",
+          "effect": "NoExecute"
+        }
+      ],
+      "priorityClassName": "system-node-critical",
+      "priority": 2000001000,
+      "enableServiceLinks": true
+    },
+    "status": {
+      "phase": "Pending"
+    }
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "pods \"kube-apiserver-minikube\" is forbidden: no PriorityClass with name system-node-critical was found",
+    "reason": "Forbidden",
+    "details": {
+      "name": "kube-apiserver-minikube",
+      "kind": "pods"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.214625Z",
+  "stageTimestamp": "2026-03-30T07:28:41.216034Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "4ddaef42-136b-4f9c-8650-4b01a3ec9669",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?allowWatchBookmarks=true&fieldSelector=metadata.name%3Dextension-apiserver-authentication&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=7m13s&timeoutSeconds=433&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot watch resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.781686Z",
+  "stageTimestamp": "2026-03-30T07:28:41.782260Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "4ddaef42-136b-4f9c-8650-4b01a3ec9669",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?allowWatchBookmarks=true&fieldSelector=metadata.name%3Dextension-apiserver-authentication&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=7m13s&timeoutSeconds=433&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot watch resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.781686Z",
+  "stageTimestamp": "2026-03-30T07:28:41.782371Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "cd39aa8a-3430-407c-bc33-9c7d060629f4",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/configmaps?fieldSelector=metadata.name%3Dextension-apiserver-authentication&limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "configmaps",
+    "namespace": "kube-system",
+    "name": "extension-apiserver-authentication",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "configmaps \"extension-apiserver-authentication\" is forbidden: User \"system:kube-scheduler\" cannot list resource \"configmaps\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "name": "extension-apiserver-authentication",
+      "kind": "configmaps"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.782894Z",
+  "stageTimestamp": "2026-03-30T07:28:41.783394Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "ccc4952a-4fe8-41a5-aa82-24c67f84c77b",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/namespaces?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=6m19s&timeoutSeconds=379&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot watch resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.841080Z",
+  "stageTimestamp": "2026-03-30T07:28:41.841499Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "ccc4952a-4fe8-41a5-aa82-24c67f84c77b",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=6m19s&timeoutSeconds=379&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot watch resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.841080Z",
+  "stageTimestamp": "2026-03-30T07:28:41.841586Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "fb4b1eee-7ff9-4abb-9d69-a522ade7e596",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "namespaces",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "namespaces is forbidden: User \"system:kube-scheduler\" cannot list resource \"namespaces\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "namespaces"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.842038Z",
+  "stageTimestamp": "2026-03-30T07:28:41.842433Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "f61e3bfb-68c7-43c6-95a5-fff13ba9c20e",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/services?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m43s&timeoutSeconds=343&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot watch resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.861179Z",
+  "stageTimestamp": "2026-03-30T07:28:41.861543Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "f61e3bfb-68c7-43c6-95a5-fff13ba9c20e",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/services?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=5m43s&timeoutSeconds=343&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot watch resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.861179Z",
+  "stageTimestamp": "2026-03-30T07:28:41.861615Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "bdf66879-e256-408e-997d-6ff5866b5dfd",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/services?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "services",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "services is forbidden: User \"system:kube-scheduler\" cannot list resource \"services\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "services"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:41.861999Z",
+  "stageTimestamp": "2026-03-30T07:28:41.862433Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "12ae5f7f-3467-446b-a64d-b02337ef5e5a",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/nodes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=8m42s&timeoutSeconds=522&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:42.068308Z",
+  "stageTimestamp": "2026-03-30T07:28:42.068663Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "12ae5f7f-3467-446b-a64d-b02337ef5e5a",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/nodes?allowWatchBookmarks=true&resourceVersionMatch=NotOlderThan&sendInitialEvents=true&timeout=8m42s&timeoutSeconds=522&watch=true",
+  "verb": "watch",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot watch resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:42.068308Z",
+  "stageTimestamp": "2026-03-30T07:28:42.068791Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "6af13312-1adb-4718-8c24-949937479ac2",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/nodes?limit=500&resourceVersion=0",
+  "verb": "list",
+  "user": {
+    "username": "system:kube-scheduler",
+    "groups": [
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7608218f280853cbdf9e234f24fed6e5ba58f1b6a11dd93b95291b748346e664"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kube-scheduler/v1.35.1 (linux/amd64) kubernetes/8fea90b/scheduler",
+  "objectRef": {
+    "resource": "nodes",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "nodes is forbidden: User \"system:kube-scheduler\" cannot list resource \"nodes\" in API group \"\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "nodes"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:42.069131Z",
+  "stageTimestamp": "2026-03-30T07:28:42.069473Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "7497724a-50d8-41cd-b62c-f081c845ff67",
+  "stage": "ResponseComplete",
+  "requestURI": "/apis/rbac.authorization.k8s.io/v1/clusterrolebindings?timeout=10s",
+  "verb": "create",
+  "user": {
+    "username": "kubernetes-admin",
+    "groups": [
+      "kubeadm:cluster-admins",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=425f3f3d03b189816f96a52fff614e5ca1e53b3ecf46cf6e1bf066db7bde969b"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.2"
+  ],
+  "userAgent": "kubeadm/v1.35.1 (linux/amd64) kubernetes/8fea90b",
+  "objectRef": {
+    "resource": "clusterrolebindings",
+    "apiGroup": "rbac.authorization.k8s.io",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "clusterrolebindings.rbac.authorization.k8s.io is forbidden: User \"kubernetes-admin\" cannot create resource \"clusterrolebindings\" in API group \"rbac.authorization.k8s.io\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "group": "rbac.authorization.k8s.io",
+      "kind": "clusterrolebindings"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "clusterrolebindings.rbac.authorization.k8s.io is forbidden: User \"kubernetes-admin\" cannot create resource \"clusterrolebindings\" in API group \"rbac.authorization.k8s.io\" at the cluster scope",
+    "reason": "Forbidden",
+    "details": {
+      "group": "rbac.authorization.k8s.io",
+      "kind": "clusterrolebindings"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:28:42.377055Z",
+  "stageTimestamp": "2026-03-30T07:28:42.377669Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "RequestResponse",
+  "auditID": "d6c03a40-a641-4174-8ddd-c87bd6e60545",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/secrets?limit=500",
+  "verb": "list",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "impersonatedUser": {
+    "username": "system:serviceaccount:secure-ops:monitoring",
+    "groups": [
+      "system:serviceaccounts",
+      "system:serviceaccounts:secure-ops",
+      "system:authenticated"
+    ]
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "secrets",
+    "namespace": "kube-system",
+    "apiVersion": "v1"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "status": "Failure",
+    "message": "secrets is forbidden: User \"system:serviceaccount:secure-ops:monitoring\" cannot list resource \"secrets\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "secrets"
+    },
+    "code": 403
+  },
+  "responseObject": {
+    "kind": "Status",
+    "apiVersion": "v1",
+    "metadata": {},
+    "status": "Failure",
+    "message": "secrets is forbidden: User \"system:serviceaccount:secure-ops:monitoring\" cannot list resource \"secrets\" in API group \"\" in the namespace \"kube-system\"",
+    "reason": "Forbidden",
+    "details": {
+      "kind": "secrets"
+    },
+    "code": 403
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.197334Z",
+  "stageTimestamp": "2026-03-30T07:31:06.197849Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "forbid",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d5976d20-4fd2-4759-8983-51a714499ec1",
+  "stage": "RequestReceived",
+  "requestURI": "/api/v1/namespaces/kube-system/pods/coredns-7d764666f9-q9l66/exec?command=cat&command=%2Fetc%2Fresolv.conf&container=coredns&stderr=true&stdout=true",
+  "verb": "get",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "coredns-7d764666f9-q9l66",
+    "apiVersion": "v1",
+    "subresource": "exec"
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.697394Z",
+  "stageTimestamp": "2026-03-30T07:31:06.697394Z"
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d5976d20-4fd2-4759-8983-51a714499ec1",
+  "stage": "ResponseStarted",
+  "requestURI": "/api/v1/namespaces/kube-system/pods/coredns-7d764666f9-q9l66/exec?command=cat&command=%2Fetc%2Fresolv.conf&container=coredns&stderr=true&stdout=true",
+  "verb": "get",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "coredns-7d764666f9-q9l66",
+    "apiVersion": "v1",
+    "subresource": "exec"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "code": 101
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.697394Z",
+  "stageTimestamp": "2026-03-30T07:31:06.699318Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
+{
+  "kind": "Event",
+  "apiVersion": "audit.k8s.io/v1",
+  "level": "Metadata",
+  "auditID": "d5976d20-4fd2-4759-8983-51a714499ec1",
+  "stage": "ResponseComplete",
+  "requestURI": "/api/v1/namespaces/kube-system/pods/coredns-7d764666f9-q9l66/exec?command=cat&command=%2Fetc%2Fresolv.conf&container=coredns&stderr=true&stdout=true",
+  "verb": "get",
+  "user": {
+    "username": "minikube-user",
+    "groups": [
+      "system:masters",
+      "system:authenticated"
+    ],
+    "extra": {
+      "authentication.kubernetes.io/credential-id": [
+        "X509SHA256=7de69ddf44101519a220cb2080ab849d21b3d0db890c18bbc18e6a35d39772eb"
+      ]
+    }
+  },
+  "sourceIPs": [
+    "192.168.49.1"
+  ],
+  "userAgent": "kubectl/v1.34.6 (linux/amd64) kubernetes/8b2bf66",
+  "objectRef": {
+    "resource": "pods",
+    "namespace": "kube-system",
+    "name": "coredns-7d764666f9-q9l66",
+    "apiVersion": "v1",
+    "subresource": "exec"
+  },
+  "responseStatus": {
+    "metadata": {},
+    "code": 101
+  },
+  "requestReceivedTimestamp": "2026-03-30T07:31:06.697394Z",
+  "stageTimestamp": "2026-03-30T07:31:06.743506Z",
+  "annotations": {
+    "authorization.k8s.io/decision": "allow",
+    "authorization.k8s.io/reason": ""
+  }
+}
